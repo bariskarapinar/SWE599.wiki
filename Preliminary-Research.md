@@ -1,4 +1,4 @@
-Preliminary Research: **Tracking and Analyzing Social Media**
+### Preliminary Research: **Tracking and Analyzing Social Media**
 
 In order to analyze social media, it is necessary to start by analyzing what kind of posts social media users make and how they use social media. 
 
@@ -49,3 +49,39 @@ The following situations are observed when brands and companies follow and analy
 * Engagement Rate % Increase/Decrease
 * Honorable Mentions
 * Received DMs/Messages
+
+## Existing Systems
+
+**Rosette Text Analytics**
+
+`https://www.rosette.com/capability/topic-extractor/#overview `
+
+While examining the topic extraction, I thought that existing systems and their features should also be examined. It is important at this stage to understand how existing systems work, what features they have, and where they are weak.
+
+While researching Existing systems, I first came across the Rosette Text Analytics tool. A tool that captures frequently used words and related keywords through the database, which is a basic technique for topic extraction. It can also extract quotations and various concepts from the subject content. The most important features of the Rosette Text Analytics tool are English only, Extracts keywords, defines concepts, Cloud or on-premises deployments, Fast and scalable, Industrial power support, Continuous stress tested and improved.
+
+**MonkeyLearn**
+
+`https://monkeylearn.com/ `
+
+Another popular and successful technology among existing systems is MonkeyLearn. MonkeyLearn topic extraction system automatically detects topics in Text data. Emails, support tickets, social media posts, online reviews, etc. It deals with large volumes of unstructured text such as It is a system developed mostly for use in commercial areas. They also classify themselves as a topic detection, topic modeling or topic extraction tool. They use the two most common approaches to machine learning and topic analysis, NLP topic modeling and NLP topic classification techniques. They analyze the subject in three different ways. Document level: topic model takes different topics from a full text. For example, the subjects of an email or a news article. Sentence level: the subject model takes the subject of a single sentence. For example, the title of a news article. Sub-sentence level: the topic model takes the subject of sub-phrases from within a sentence. For example, different topics in a single sentence of a product review.
+
+
+**Meaning Cloud API**
+
+`https://www.meaningcloud.com/developer/topics-extraction`
+
+Another topic extraction tool is Meaning Cloud API. This API developed by Meaning Cloud. The biggest difference compared to other tools is that it can do topic extraction in many languages. Supported languages: English, Spanish, French, Italian, Portuguese, Catalan, Danish, Swedish, Norwegian, Finnish, Chinese, Russian, Arabic. It can also make inferences consisting of more than one word. Instead of specifying a title with a single word, it can also extract titles consisting of several words. Although this system does not create as professional a perception as the others, it stands out because it combines complex natural language processing techniques.
+
+**Node Functions**
+
+`https://nocodefunctions.com/`
+
+Apart from high-tech tools like these, there are other tools that are more basic but have a high success rate. An example of these tools is the node functions tool. This is an example of a basic but well-working tool that gives you analysis results when you upload a particular file.
+
+**Lingua Kit**
+
+`https://linguakit.com/en/keyword-extractor` 
+
+Likewise, another tool that works at a basic level but with good results is the Lingua Kit. The Keyword Extractor tool of Lingua Kit, which gives successful results, can analyze the topic from articles up to 5000 characters. With its web-based interface, it can help you extract keywords by copying a text you have here.
+
