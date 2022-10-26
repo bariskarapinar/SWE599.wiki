@@ -1,4 +1,6 @@
-### Preliminary Research: **Tracking and Analyzing Social Media**
+### Research: **Tracking and Analyzing Social Media**
+
+## Preliminary  Research:
 
 In order to analyze social media, it is necessary to start by analyzing what kind of posts social media users make and how they use social media. 
 
@@ -50,7 +52,7 @@ The following situations are observed when brands and companies follow and analy
 * Honorable Mentions
 * Received DMs/Messages
 
-## Existing Systems
+## Existing System Research
 
 **Rosette Text Analytics**
 
