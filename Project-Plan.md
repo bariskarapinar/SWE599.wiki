@@ -1,6 +1,6 @@
 Project Plan
 
-SWE 599 Topic extraction using knowledge graphs (such as Wikidata, DBPedia)
+SWE 599 Topic extraction
 
 Social media tracking is the process of monitoring a brand's online conversations. Social analytics tools help you hear what people are saying about your brand across different social channels. These tools monitor social media, news, blogs and media.
 
